@@ -1,0 +1,186 @@
+{
+  "type": "scalar.function",
+  "description": "Evaluates the active maintenance rhythms, contributor resilience, and organizational infrastructure of a software library. Synthesizes Active Maintenance & Release Cadence and Bus Factor & Maintainer Resilience dimensions to assess whether the library is actively cared for by a resilient team. Returns a probability distribution where higher values indicate better health across both dimensions.",
+  "input_schema": {
+    "type": "object",
+    "description": "Input for library maintenance vitality and governance evaluation",
+    "properties": {
+      "items": {
+        "type": "array",
+        "description": "Single-element array containing one library description to evaluate.",
+        "minItems": 1,
+        "maxItems": 1,
+        "items": {
+          "type": "string",
+          "description": "Text description of library"
+        }
+      },
+      "context": {
+        "type": "string",
+        "description": "Adoption scenario context."
+      }
+    },
+    "required": [
+      "items",
+      "context"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Eval health"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "eval"
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "2"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "3"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "4"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "max(output['scores'])"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Eval vitality"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "eval"
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "2"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "3"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "4"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "max(output['scores'])"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Eval resilience"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "eval"
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "1"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "2"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "3"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "4"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "max(output['scores'])"
+      }
+    }
+  ]
+}

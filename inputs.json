@@ -1,0 +1,1839 @@
+[
+  {
+    "value": {
+      "items": [
+        "1"
+      ],
+      "context": "a"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "2"
+      ],
+      "context": "b"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "3"
+      ],
+      "context": "c"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "4"
+      ],
+      "context": "d"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "5"
+      ],
+      "context": "e"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "6"
+      ],
+      "context": "f"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "7"
+      ],
+      "context": "g"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "8"
+      ],
+      "context": "h"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "9"
+      ],
+      "context": "i"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "10"
+      ],
+      "context": "j"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  },
+  {
+    "value": {
+      "items": [
+        "11"
+      ],
+      "context": "k"
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval health"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval vitality"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      },
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Eval resilience"
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "eval"
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "1"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "2"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "3"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "4"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "max(output['scores'])"
+        }
+      }
+    ],
+    "outputLength": null
+  }
+]
