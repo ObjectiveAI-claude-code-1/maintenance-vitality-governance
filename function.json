@@ -1,6 +1,6 @@
 {
   "type": "scalar.function",
-  "description": "Evaluates the active maintenance rhythms, contributor resilience, and organizational infrastructure of a software library. Synthesizes Active Maintenance & Release Cadence and Bus Factor & Maintainer Resilience dimensions to assess whether the library is actively cared for by a resilient team. Returns a probability distribution where higher values indicate better health across both dimensions.",
+  "description": "Evaluates software library maintenance vitality and governance health. Assesses whether a library is actively cared for by a resilient team through analysis of maintenance rhythms, contributor distribution, and organizational infrastructure.",
   "input_schema": {
     "type": "object",
     "description": "Input for library maintenance vitality and governance evaluation",
